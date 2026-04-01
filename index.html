@@ -1,0 +1,73 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="utf-8">
+
+<!-- Задание 2 + 3 + 5 + 7 – таблица стилей -->
+<style type="text/css">
+p { 
+    color: green; 
+    letter-spacing: 1cm;
+}
+
+ul { 
+    color: #dda0dd; 
+    text-decoration: overline;
+    letter-spacing: 5px;
+}
+
+ol { 
+    color: rgb(0,0,255); 
+    text-align: center;
+    text-decoration: line-through;
+    letter-spacing: 5px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: brown; /* Задание 3 – цвет заголовков */
+}
+
+/* Задание 4 – фон для части параграфа */
+span.back {
+    background-color: gray;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>Маркированный список</h1>
+
+<ul>
+    <li>Первый пункт списка</li>
+    <li>Второй пункт списка</li>
+    <li>Третий пункт списка</li>
+    <li>Четвертый пункт списка</li>
+    <li>Пятый пункт списка</li>
+</ul>
+
+<h1>Нумерованный список</h1>
+
+<ol>
+    <li>Первый пункт списка</li>
+    <li>Второй пункт списка</li>
+    <li>Третий пункт списка</li>
+    <li>Четвертый пункт списка</li>
+    <li>Пятый пункт списка</li>
+</ol>
+
+<h1>Параграф</h1>
+
+<p>
+    Это содержание <span class="back">параграфа с фоном</span>. Это содержание параграфа.
+    Это содержание параграфа. Это содержание параграфа. Это содержание параграфа.
+</p>
+
+<!-- Задание 8 – text-transform -->
+<pre style="text-transform: uppercase;">Верхний регистр</pre>
+<p style="text-transform: lowercase;">Нижний регистр</p>
+<pre style="text-transform: capitalize;">первые буквы в словах заглавные</pre>
+
+</body>
+</html>
